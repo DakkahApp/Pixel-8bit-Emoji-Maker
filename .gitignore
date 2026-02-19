@@ -1,0 +1,79 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Python cache / bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.hypothesis/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Build / packaging artifacts
+build/
+dist/
+site/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp
+*.log
+*.tmp
+.tmp/
+
+# Local env files
+.env
+.env.*
+
+# Runtime/generated outputs
+runs/*
+!runs/.gitkeep
+
+# Keep only required external content for publish
+external/*
+!external/UPSTREAM_SOURCES.md
+!external/twemoji/
+!external/fluentui-emoji/
+external/twemoji/*
+!external/twemoji/assets/
+!external/twemoji/assets/**
+external/fluentui-emoji/*
+!external/fluentui-emoji/assets/
+!external/fluentui-emoji/assets/**
+
+# Generated dataset artifacts
+emojis-converted/**/convert-report.json
+
+# Optional local docs artifacts
+reports/
+
+# Unnecessary files
+prd.md
+sample.jpg
+blue-face.png
+yellow-fave.png
+.qodo
